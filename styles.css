@@ -829,3 +829,169 @@ button:focus-visible {
 }
 
 
+/* ==========================================
+   AGENDAMENTO PREMIUM
+   ========================================== */
+
+.booking {
+  background: #f4efe5;
+}
+
+.booking-content {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.booking-content .eyebrow {
+  color: var(--gold-dark);
+}
+
+.booking h2 {
+  margin: 0 0 18px;
+  color: var(--green-dark);
+  font-size: clamp(36px, 4.5vw, 56px);
+  line-height: 1.2;
+}
+
+.booking h2 em {
+  color: var(--gold-dark);
+}
+
+.booking-description {
+  max-width: 650px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.booking-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin: 40px 0;
+}
+
+.booking-card {
+  padding: 32px;
+  background: var(--green-dark);
+  border: 1px solid var(--gold);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.booking-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(3,39,32,.15);
+}
+
+.booking-icon {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--gold-light);
+  font-size: 32px;
+}
+
+.booking-card h3 {
+  margin: 0 0 12px;
+  color: var(--gold-light);
+  font-size: 27px;
+}
+
+.booking-card p {
+  color: #e0e8df;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.booking-detail {
+  display: block;
+  margin-top: 20px;
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: .5px;
+}
+
+.booking-form {
+  max-width: 650px;
+  padding: 35px;
+  background: #fffdf8;
+  border: 1px solid rgba(152,114,60,.35);
+  box-shadow: 0 15px 45px rgba(3,39,32,.07);
+}
+
+.booking-form > label,
+.booking-form legend {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--green-dark);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.booking-form select {
+  width: 100%;
+  min-height: 52px;
+  margin-bottom: 28px;
+  padding: 12px 15px;
+  color: var(--text);
+  background: white;
+  border: 1px solid #d8c9ac;
+  border-radius: 0;
+  font: inherit;
+}
+
+.booking-form fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 0 28px;
+  padding: 0;
+  border: 0;
+}
+
+.booking-form legend {
+  width: 100%;
+}
+
+.booking-choice {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 14px 18px;
+  color: var(--green-dark);
+  background: #f5f0e6;
+  border: 1px solid #d8c9ac;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.booking-choice input {
+  accent-color: var(--green);
+}
+
+.booking-submit {
+  width: 100%;
+  border-radius: 0;
+  border: 0;
+}
+
+.booking-privacy {
+  margin: 17px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+@media (max-width: 650px) {
+  .booking-options {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-form {
+    padding: 24px 18px;
+  }
+
+  .booking-card {
+    padding: 27px;
+  }
+}
+
