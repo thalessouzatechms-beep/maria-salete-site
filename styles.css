@@ -1,203 +1,119 @@
 
 
-/* ======================================
-   MARIA SALETE - DESIGN PREMIUM
-   ESTILOS COMPATIVEIS COM O HTML
-====================================== */
 
-:root {
-  --gold: #d6b36e;
-  --gold-light: #f1dca8;
-  --green: #073e35;
-  --green-dark: #031f1b;
-  --green-deep: #021713;
-  --cream: #faf7ef;
+/* ===== AJUSTE FINO DO LAYOUT ===== */
+
+* {
+  box-sizing: border-box;
 }
 
-/* FUNDO E TIPOGRAFIA */
-
-body {
-  background: var(--cream) !important;
-  color: #263b33;
-  font-family: 'DM Sans', sans-serif;
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
 }
-
-h1, h2, h3 {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-weight: 500;
-}
-
-/* CABEÇALHO */
 
 .site-header {
-  background: var(--green-dark) !important;
-  color: var(--cream);
-  border-bottom: 1px solid var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px 6%;
 }
 
-.site-header .brand,
+.site-header .nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
 .site-header .nav a {
-  color: var(--gold-light) !important;
+  text-decoration: none;
+  font-size: 12px;
+  white-space: nowrap;
 }
 
-.site-header .nav a:hover {
-  color: white !important;
-}
-
-/* CAPA PRINCIPAL */
+/* CAPA */
 
 .hero {
-  background:
-    radial-gradient(
-      circle at 80% 25%,
-      rgba(24, 102, 81, .55),
-      transparent 38%
-    ),
-    linear-gradient(
-      135deg,
-      #021b17,
-      #075044 55%,
-      #03251f
-    ) !important;
-
-  color: var(--cream) !important;
-  padding: 100px 7%;
-  min-height: 680px;
-  position: relative;
-  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
+  align-items: center;
+  gap: 50px;
+  width: 100%;
+  padding: 90px 7%;
 }
 
 .hero-copy {
-  position: relative;
-  z-index: 2;
+  width: 100%;
+  max-width: 680px;
+  min-width: 0;
 }
 
 .hero-copy h1 {
-  color: var(--gold-light) !important;
-  font-size: clamp(42px, 6vw, 76px);
+  width: 100%;
+  max-width: 680px;
+  font-size: clamp(38px, 5vw, 66px);
   line-height: 1.08;
-  max-width: 750px;
+  overflow-wrap: break-word;
+  margin: 20px 0;
 }
 
-.hero-copy p,
 .hero-text {
-  color: #e2e8df !important;
+  max-width: 540px;
+  font-size: 16px;
   line-height: 1.8;
 }
 
-.eyebrow {
-  color: var(--gold) !important;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  font-size: 11px;
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 28px;
 }
-
-/* ILUSTRAÇÃO DA CAPA */
 
 .hero-art {
-  background:
-    radial-gradient(
-      circle at 50% 30%,
-      #176451,
-      #073c32 65%,
-      #031f1a
-    ) !important;
-
-  border: 1px solid rgba(214,179,110,.7);
-  box-shadow: 0 20px 60px rgba(0,0,0,.25);
+  width: 100%;
+  max-width: 440px;
+  min-height: 400px;
+  margin: auto;
+  border-radius: 220px 220px 8px 8px;
+  overflow: hidden;
 }
 
-.hero-art .sun {
-  background: linear-gradient(
-    135deg,
-    #f1dca8,
-    #a98243
-  ) !important;
-}
+/* CELULAR E TABLET */
 
-.hero-art .arch-back {
-  background: #47796b !important;
-}
+@media (max-width: 800px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
 
-.hero-art .arch-front {
-  background: #0a5748 !important;
-}
+  .site-header .nav {
+    justify-content: center;
+    width: 100%;
+    gap: 14px;
+  }
 
-.hero-art .art-caption {
-  color: var(--gold-light) !important;
-}
-
-/* BOTÕES */
-
-.button-primary,
-.button.primary {
-  background: linear-gradient(
-    135deg,
-    #f1dca8,
-    #bd914d
-  ) !important;
-
-  color: #102d24 !important;
-  border: 1px solid var(--gold-light);
-  border-radius: 2px;
-  padding: 16px 28px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-
-.button-primary:hover,
-.button.primary:hover {
-  background: #fff5dc !important;
-  transform: translateY(-3px);
-}
-
-.text-link {
-  color: var(--gold-light) !important;
-}
-
-/* INTRODUÇÃO */
-
-.intro-section {
-  background: var(--cream) !important;
-  color: var(--green-dark);
-  padding: 100px 7%;
-}
-
-.intro-section h2,
-.intro-section h3 {
-  color: var(--green) !important;
-}
-
-.intro-section p {
-  color: #58675e;
-  line-height: 1.9;
-}
-
-/* DETALHES */
-
-::selection {
-  background: var(--gold);
-  color: var(--green-dark);
-}
-
-/* CELULAR */
-
-@media (max-width: 768px) {
   .hero {
+    grid-template-columns: 1fr;
     padding: 65px 6%;
-    min-height: auto;
+    gap: 35px;
+  }
+
+  .hero-copy {
+    max-width: 100%;
   }
 
   .hero-copy h1 {
-    font-size: 43px;
+    font-size: clamp(38px, 9vw, 54px);
   }
 
-  .intro-section {
-    padding: 65px 6%;
-  }
-
-  .site-header {
-    padding: 15px 5%;
+  .hero-art {
+    max-width: 340px;
+    min-height: 320px;
   }
 }
+
