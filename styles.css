@@ -1,346 +1,203 @@
 
+
 /* ======================================
-   MARIA SALETE - LUXURY EMERALD DESIGN
+   MARIA SALETE - DESIGN PREMIUM
+   ESTILOS COMPATIVEIS COM O HTML
 ====================================== */
 
 :root {
-  --gold: #d5b16b;
-  --gold-light: #f0d99e;
-  --gold-dark: #98733c;
-
+  --gold: #d6b36e;
+  --gold-light: #f1dca8;
   --green: #073e35;
-  --green-dark: #032c26;
-  --green-deep: #021e1a;
-  --green-light: #145649;
-
-  --cream: #faf8f1;
-  --white: #ffffff;
-  --text: #263d35;
-  --muted: #a9b8ae;
-
-  --serif: 'Cormorant Garamond', Georgia, serif;
-  --sans: 'DM Sans', Arial, sans-serif;
+  --green-dark: #031f1b;
+  --green-deep: #021713;
+  --cream: #faf7ef;
 }
 
-/* FUNDO GERAL */
+/* FUNDO E TIPOGRAFIA */
 
 body {
-  background: var(--cream);
-  color: var(--text);
-  font-family: var(--sans);
+  background: var(--cream) !important;
+  color: #263b33;
+  font-family: 'DM Sans', sans-serif;
 }
 
-/* TÍTULOS */
-
-h1, h2, h3, h4 {
-  font-family: var(--serif);
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
   font-weight: 500;
-  letter-spacing: .3px;
-}
-
-h1 {
-  color: var(--gold-light);
-  font-size: clamp(3rem, 6vw, 5.5rem);
-}
-
-h2 {
-  font-size: clamp(2.3rem, 4vw, 3.8rem);
 }
 
 /* CABEÇALHO */
 
-header {
-  background: var(--green-dark);
-  border-bottom: 1px solid rgba(213,177,107,.5);
-  padding: 18px 7%;
-}
-
-header nav a,
-nav a {
+.site-header {
+  background: var(--green-dark) !important;
   color: var(--cream);
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  font-size: .78rem;
+  border-bottom: 1px solid var(--gold);
 }
 
-header nav a:hover,
-nav a:hover {
-  color: var(--gold-light);
+.site-header .brand,
+.site-header .nav a {
+  color: var(--gold-light) !important;
 }
 
-/* BOTÕES */
-
-button,
-.btn,
-.button,
-a.btn,
-.cta-button {
-  background: linear-gradient(135deg, #e5c782, #b58a45);
-  border: 1px solid var(--gold-light);
-  border-radius: 2px;
-  color: #172b24;
-  padding: 15px 30px;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  font-size: .75rem;
-  font-weight: 700;
-  box-shadow: 0 5px 20px rgba(0,0,0,.12);
-}
-
-button:hover,
-.btn:hover,
-.button:hover,
-a.btn:hover,
-.cta-button:hover {
-  background: var(--cream);
-  color: var(--green-dark);
-  border-color: var(--gold);
-  transform: translateY(-3px);
+.site-header .nav a:hover {
+  color: white !important;
 }
 
 /* CAPA PRINCIPAL */
 
 .hero {
+  background:
+    radial-gradient(
+      circle at 80% 25%,
+      rgba(24, 102, 81, .55),
+      transparent 38%
+    ),
+    linear-gradient(
+      135deg,
+      #021b17,
+      #075044 55%,
+      #03251f
+    ) !important;
+
+  color: var(--cream) !important;
+  padding: 100px 7%;
+  min-height: 680px;
   position: relative;
   overflow: hidden;
-  min-height: 700px;
-  background:
-    radial-gradient(ellipse at 75% 30%, rgba(24,94,75,.55), transparent 40%),
-    linear-gradient(120deg, #031f1a, #075044 60%, #021e1a);
-  color: var(--cream);
-  padding: 100px 8%;
 }
 
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  opacity: .35;
-  background:
-    repeating-linear-gradient(
-      155deg,
-      transparent 0 90px,
-      rgba(213,177,107,.17) 91px,
-      transparent 93px,
-      transparent 150px
-    );
-}
-
-.hero-content {
+.hero-copy {
   position: relative;
-  z-index: 1;
+  z-index: 2;
 }
 
-.hero-content p {
-  color: #e0e5dc;
-  max-width: 520px;
+.hero-copy h1 {
+  color: var(--gold-light) !important;
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 1.08;
+  max-width: 750px;
 }
 
-.hero-image {
-  position: relative;
-  z-index: 1;
+.hero-copy p,
+.hero-text {
+  color: #e2e8df !important;
+  line-height: 1.8;
 }
 
-.hero-image img {
-  border: 1px solid var(--gold);
-  border-radius: 180px 180px 0 0;
-  box-shadow: 0 0 35px rgba(213,177,107,.2);
-}
-
-/* ETIQUETAS */
-
-.eyebrow,
-.subtitle {
-  color: var(--gold-light);
+.eyebrow {
+  color: var(--gold) !important;
   letter-spacing: 4px;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+
+/* ILUSTRAÇÃO DA CAPA */
+
+.hero-art {
+  background:
+    radial-gradient(
+      circle at 50% 30%,
+      #176451,
+      #073c32 65%,
+      #031f1a
+    ) !important;
+
+  border: 1px solid rgba(214,179,110,.7);
+  box-shadow: 0 20px 60px rgba(0,0,0,.25);
+}
+
+.hero-art .sun {
+  background: linear-gradient(
+    135deg,
+    #f1dca8,
+    #a98243
+  ) !important;
+}
+
+.hero-art .arch-back {
+  background: #47796b !important;
+}
+
+.hero-art .arch-front {
+  background: #0a5748 !important;
+}
+
+.hero-art .art-caption {
+  color: var(--gold-light) !important;
+}
+
+/* BOTÕES */
+
+.button-primary,
+.button.primary {
+  background: linear-gradient(
+    135deg,
+    #f1dca8,
+    #bd914d
+  ) !important;
+
+  color: #102d24 !important;
+  border: 1px solid var(--gold-light);
+  border-radius: 2px;
+  padding: 16px 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
   text-transform: uppercase;
 }
 
-/* SEÇÃO SOBRE */
-
-.about {
-  background: var(--cream);
+.button-primary:hover,
+.button.primary:hover {
+  background: #fff5dc !important;
+  transform: translateY(-3px);
 }
 
-.about h2 {
+.text-link {
+  color: var(--gold-light) !important;
+}
+
+/* INTRODUÇÃO */
+
+.intro-section {
+  background: var(--cream) !important;
+  color: var(--green-dark);
+  padding: 100px 7%;
+}
+
+.intro-section h2,
+.intro-section h3 {
+  color: var(--green) !important;
+}
+
+.intro-section p {
+  color: #58675e;
+  line-height: 1.9;
+}
+
+/* DETALHES */
+
+::selection {
+  background: var(--gold);
   color: var(--green-dark);
 }
 
-.about-image img {
-  border: 1px solid var(--gold);
-  border-radius: 0;
-  box-shadow: 14px 14px 0 rgba(213,177,107,.22);
-}
+/* CELULAR */
 
-/* SERVIÇOS */
-
-.services {
-  background:
-    radial-gradient(ellipse at 50% 0%, #12584b, transparent 70%),
-    var(--green-dark);
-  color: var(--cream);
-}
-
-.services h2,
-.services h3 {
-  color: var(--gold-light);
-}
-
-.services p {
-  color: #c6d4cb;
-}
-
-.service-card,
-.card {
-  background: rgba(4,52,44,.88);
-  border: 1px solid rgba(213,177,107,.55);
-  border-radius: 0;
-  box-shadow: 0 12px 30px rgba(0,0,0,.2);
-}
-
-.service-card:hover,
-.card:hover {
-  background: #105044;
-  border-color: var(--gold-light);
-  transform: translateY(-7px);
-}
-
-/* DIFERENCIAIS */
-
-.benefits {
-  background: var(--green-deep);
-  border-top: 1px solid rgba(213,177,107,.5);
-  border-bottom: 1px solid rgba(213,177,107,.5);
-}
-
-.benefits h2,
-.benefits h3 {
-  color: var(--gold-light);
-}
-
-/* DEPOIMENTOS */
-
-.testimonials {
-  background:
-    radial-gradient(ellipse at center, #10483d, #031e19);
-  color: var(--cream);
-}
-
-.testimonials h2 {
-  color: var(--gold-light);
-}
-
-.testimonial-card {
-  background: rgba(11,65,54,.8);
-  color: var(--cream);
-  border: 1px solid rgba(213,177,107,.6);
-  border-left: 2px solid var(--gold);
-  border-radius: 0;
-}
-
-.testimonial-card p {
-  color: #e0e5dc;
-}
-
-/* CONTATO */
-
-.contact {
-  background:
-    radial-gradient(ellipse at 80% 20%, rgba(21,91,73,.65), transparent 55%),
-    var(--green-dark);
-  color: var(--cream);
-}
-
-.contact h2,
-.contact h3 {
-  color: var(--gold-light);
-}
-
-.contact p {
-  color: #d5ded7;
-}
-
-/* FORMULÁRIOS */
-
-input,
-textarea,
-select {
-  background: rgba(255,255,255,.96);
-  color: var(--green-dark);
-  border: 1px solid var(--gold);
-  border-radius: 2px;
-}
-
-input:focus,
-textarea:focus,
-select:focus {
-  border-color: var(--gold-light);
-  box-shadow: 0 0 0 3px rgba(213,177,107,.2);
-}
-
-/* RODAPÉ */
-
-footer {
-  background: #011b17;
-  border-top: 1px solid rgba(213,177,107,.6);
-  color: var(--cream);
-}
-
-footer p,
-footer a {
-  color: #c4d0c8;
-}
-
-footer a:hover {
-  color: var(--gold-light);
-}
-
-/* WHATSAPP */
-
-.whatsapp,
-.whatsapp-button {
-  border-radius: 50%;
-  border: 2px solid white;
-}
-
-/* ELEMENTOS DECORATIVOS */
-
-.section-title {
-  position: relative;
-}
-
-.section-title::after {
-  content: "";
-  display: block;
-  width: 65px;
-  height: 2px;
-  margin: 22px auto 0;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    var(--gold),
-    transparent
-  );
-}
-
-/* RESPONSIVIDADE */
-
-@media (max-width: 650px) {
+@media (max-width: 768px) {
   .hero {
+    padding: 65px 6%;
     min-height: auto;
-    padding: 75px 6%;
   }
 
-  .hero-image img {
-    height: 420px;
+  .hero-copy h1 {
+    font-size: 43px;
   }
 
-  header {
-    background: var(--green-dark);
+  .intro-section {
+    padding: 65px 6%;
   }
 
-  nav a {
-    color: var(--cream);
+  .site-header {
+    padding: 15px 5%;
   }
 }
