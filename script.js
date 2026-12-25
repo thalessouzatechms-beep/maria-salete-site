@@ -1,5 +1,5 @@
 // Configure o número no formato internacional: 55 + DDD + número, somente dígitos.
-const WHATSAPP_NUMBER = "55DDDNÚMERO";
+const WHATSAPP_NUMBER = "5547991665735";
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".nav");
 menuButton?.addEventListener("click", () => {
