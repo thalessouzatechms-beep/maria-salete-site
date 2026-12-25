@@ -821,4 +821,74 @@ button:focus-visible {
   }
 }
 
+/* AJUSTE DEFINITIVO - MARCA E RETRATO */
+.site-header .brand {
+  width: 145px !important;
+  max-width: 145px !important;
+  height: 55px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+
+.site-header .brand img {
+  width: 135px !important;
+  height: 48px !important;
+  max-width: 135px !important;
+  object-fit: contain !important;
+}
+
+.footer .brand {
+  width: 130px !important;
+  max-width: 130px !important;
+  overflow: hidden !important;
+}
+
+.footer .brand img {
+  width: 120px !important;
+  height: 42px !important;
+  object-fit: contain !important;
+}
+
+/* A FOTO FICA LIMITADA AO QUADRO */
+.hero-art.photo-frame {
+  width: 100% !important;
+  max-width: 420px !important;
+  height: 500px !important;
+  min-height: 0 !important;
+  position: relative !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+  padding: 12px !important;
+}
+
+.hero-art.photo-frame img {
+  position: absolute !important;
+  top: 12px !important;
+  left: 12px !important;
+  width: calc(100% - 24px) !important;
+  height: calc(100% - 24px) !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  object-position: center 25% !important;
+  border-radius: 200px 200px 3px 3px !important;
+}
+
+@media (max-width: 650px) {
+  .site-header .brand {
+    width: 115px !important;
+    max-width: 115px !important;
+  }
+
+  .site-header .brand img {
+    width: 110px !important;
+  }
+
+  .hero-art.photo-frame {
+    max-width: 320px !important;
+    height: 400px !important;
+  }
+}
+
+
 
