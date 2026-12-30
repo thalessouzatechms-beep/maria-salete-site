@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thalessouzatechms-beep.github.io/maria-salete-site/sitemap.xml
